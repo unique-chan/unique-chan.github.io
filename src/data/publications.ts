@@ -180,7 +180,7 @@ export const publications: Publication[] = [
     // citations: 0,
     tags: ["Semantic Segmentation", "Shadow-robust", "Augmentation"],
     links: [
-      { label: "Paper", href: "#" },
+      { label: "Paper", href: "https://ieeexplore.ieee.org/document/11815949/" },
       { label: "Supp. Material (Arxiv)", href: "https://arxiv.org/abs/2610.23440" },
       // { label: "Code", href: "https://unique-chan.github.io/G-MAD-Project/" },
       // { label: "Dataset", href: "https://unique-chan.github.io/AMOD-Project/" }
