@@ -149,25 +149,6 @@ export const publications: Publication[] = [
   },
 
 
-
-  {
-    title: "High Fidelity and Real-time Video Face Swapping",
-    authors: "Jongmin Yu✝, Hyeontaek Oh, Jangwon Lee, Yechan Kim, Moongu Jeon, Jinhong Yang",
-    venue: "IEEE International Conference on Automatic Face and Gesture Recognition (FG)",
-    year: 2026,
-    type: "Conference",
-    image: "/paper_snapshots/fg-face.png",
-    // imageAlt: "-",
-    ranking: "CORE B", //  | CCF C
-    // citations: 0,
-    tags: ["Face Swapping", "Real-time", "Video Processing"],
-    links: [
-      { label: "Paper", href: "https://doi.org/10.1109/FG67764.2026.11557069" },
-
-    ],
-    featured: false
-  },
-
     {
     title: "ShadowCast: On-the-Fly Context-Aware Shadow Augmentation for Remote Sensing Image Segmentation",
     authors: "Dongho Yoon, Yechan Kim✝, Jongmin Joo, JongHyun Park, Moongu Jeon✝",
@@ -188,6 +169,27 @@ export const publications: Publication[] = [
     ],
     featured: false
   },
+
+
+
+  {
+    title: "High Fidelity and Real-time Video Face Swapping",
+    authors: "Jongmin Yu✝, Hyeontaek Oh, Jangwon Lee, Yechan Kim, Moongu Jeon, Jinhong Yang",
+    venue: "IEEE International Conference on Automatic Face and Gesture Recognition (FG)",
+    year: 2026,
+    type: "Conference",
+    image: "/paper_snapshots/fg-face.png",
+    // imageAlt: "-",
+    ranking: "CORE B", //  | CCF C
+    // citations: 0,
+    tags: ["Face Swapping", "Real-time", "Video Processing"],
+    links: [
+      { label: "Paper", href: "https://doi.org/10.1109/FG67764.2026.11557069" },
+
+    ],
+    featured: false
+  },
+
 
 
 
