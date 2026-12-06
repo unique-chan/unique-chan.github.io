@@ -74,7 +74,8 @@ export const patents: Patent[] = [
     filingNumber: "10-2024-0090992",
     filingDate: "2024.07.10",
     year: 2024,
-    status: "Filed",
+    registrationNumber: "#",
+    status: "Registered",
     links: []
   },
 
