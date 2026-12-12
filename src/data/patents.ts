@@ -68,27 +68,32 @@ export const patents: Patent[] = [
   },
 
   {
-    title: "군중 밀도 추정 모델 학습에 이용 가능한 가상 데이터 생성 방법 및 시스템",
-    inventors: "김예찬, 김성헌, 김시현, 전문구",
-    country: "KOR",
-    filingNumber: "10-2024-0090992",
-    filingDate: "2024.07.10",
-    year: 2024,
-    registrationNumber: "#",
-    status: "Registered",
-    links: []
-  },
-
-  {
     title: "표적 탐지를 위한 가상 영상 데이터 생성 장치, 방법 및 컴퓨터 프로그램",
     inventors: "김예찬, 박종현, 전문구",
     country: "KOR",
     filingNumber: "10-2023-0156525",
     filingDate: "2023.11.13",
-    year: 2023,
-    status: "Filed",
+    year: 2026,
+    //year: 2023,
+    status: "Registered",
+    registrationNumber: "#",
     links: []
   },
+
+
+  {
+    title: "군중 밀도 추정 모델 학습에 이용 가능한 가상 데이터 생성 방법 및 시스템",
+    inventors: "김예찬, 김성헌, 김시현, 전문구",
+    country: "KOR",
+    filingNumber: "10-2024-0090992",
+    filingDate: "2024.07.10",
+    year: 2026,
+    //year: 2024,
+    registrationNumber: "10-3060957",
+    status: "Registered",
+    links: []
+  },
+
 
   {
     title: "대중교통 빅데이터 기반의 관광객 이동 패턴 식별 및 관광 코스 추천을 위한 시스템, 방법 및 프로그램",
