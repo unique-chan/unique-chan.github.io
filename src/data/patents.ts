@@ -94,6 +94,19 @@ export const patents: Patent[] = [
     links: []
   },
 
+  {
+    title: "노이즈 개선 네트워크 기반 보행 인식 장치 및 방법",
+    inventors: "윤용상, 김예찬, 전문구",
+    country: "KOR",
+    filingNumber: "10-2021-0115818",
+    filingDate: "2021.08.31",
+    registrationNumber: "10-2636549",
+    //year: 2021,
+    year:2024,
+    status: "Registered",
+    links: []
+  },
+
 
   {
     title: "대중교통 빅데이터 기반의 관광객 이동 패턴 식별 및 관광 코스 추천을 위한 시스템, 방법 및 프로그램",
@@ -103,18 +116,6 @@ export const patents: Patent[] = [
     filingDate: "2022.02.28",
     year: 2022,
     status: "Filed",
-    links: []
-  },
-
-  {
-    title: "노이즈 개선 네트워크 기반 보행 인식 장치 및 방법",
-    inventors: "윤용상, 김예찬, 전문구",
-    country: "KOR",
-    filingNumber: "10-2021-0115818",
-    filingDate: "2021.08.31",
-    registrationNumber: "10-2636549",
-    year: 2021,
-    status: "Registered",
     links: []
   },
 
