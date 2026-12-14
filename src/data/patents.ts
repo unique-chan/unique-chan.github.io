@@ -76,8 +76,8 @@ export const patents: Patent[] = [
     year: 2026,
     //year: 2023,
     status: "Registered",
-    registrationNumber: "#",
-    links: []
+    registrationNumber: "10-3063605",
+    links: [{ label: "Patent", href: "https://doi.org/10.8080/1020230156525" }] 
   },
 
 
@@ -91,7 +91,7 @@ export const patents: Patent[] = [
     //year: 2024,
     registrationNumber: "10-3060957",
     status: "Registered",
-    links: []
+    links: [{ label: "Patent", href: "https://doi.org/10.8080/1020240090992" }]
   },
 
   {
@@ -104,7 +104,7 @@ export const patents: Patent[] = [
     //year: 2021,
     year:2024,
     status: "Registered",
-    links: []
+    links: [{ label: "Patent", href: "https://doi.org/10.8080/1020210115818" }]
   },
 
 
